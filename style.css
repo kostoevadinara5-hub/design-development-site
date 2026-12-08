@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #111;
+}
+
+.main-section {
+    background-image: linear-gradient(rgba(255, 165, 0, 0.4), rgba(255, 140, 0, 0.5)), url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 80px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 64px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 60px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2); /* Легкая тень для читаемости */
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px; 
+    max-width: 1200px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 20px; 
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card-number {
+    font-family: 'Oswald', sans-serif;
+    font-size: 72px;
+    color: #e6c200; 
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.card-text {
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 30px;
+    flex-grow: 1; 
+}
+
+.card-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #e6c200; 
+    transition: color 0.3s;
+}
+
+.card-link:hover {
+    color: #e6c200;
+}
+
+.credit {
+    color: #fff;
+    font-size: 14px;
+}
+.credit a {
+    color: #fff;
+}
+
+.footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #aaa;
+    text-decoration: none;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .main-title {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .main-title {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+    .main-section {
+        padding-top: 50px;
+    }
+}
